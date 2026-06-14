@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureAI – AI & Technology News</title>
+  <meta name="description" content="FutureAI is your premier source for artificial intelligence, technology, and innovation news." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- COOKIE BANNER -->
+<div id="cookieBanner" class="cookie-banner">
+  <p>We use cookies to improve your experience. <a href="#">Learn more</a></p>
+  <button onclick="document.getElementById('cookieBanner').style.display='none'">Accept</button>
+</div>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-date">Sunday, June 14, 2026</span>
+    <div class="topbar-right">
+      <div class="social-icons">
+        <a href="#" aria-label="Twitter/X">𝕏</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="YouTube">▶</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+      <a href="#newsletter" class="btn-subscribe">Subscribe</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <div class="logo">
+      <a href="index.html">
+        <span class="logo-future">Future</span><span class="logo-ai">AI</span>
+        <small>Your Source for AI & Technology News</small>
+      </a>
+    </div>
+    <div class="header-right">
+      <button class="search-toggle" id="searchToggle" aria-label="Search">🔍</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <div class="container">
+      <input type="text" placeholder="Search FutureAI..." />
+      <button>Search</button>
+    </div>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="main-nav" id="mainNav">
+  <div class="container nav-inner">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="category.html">AI News</a></li>
+      <li><a href="category.html">Technology</a></li>
+      <li><a href="category.html">Business</a></li>
+      <li><a href="category.html">Science</a></li>
+      <li><a href="category.html">Startups</a></li>
+      <li><a href="category.html">Opinion</a></li>
+      <li><a href="category.html">Videos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- BREAKING NEWS TICKER -->
+<div class="breaking-ticker">
+  <div class="container ticker-inner">
+    <span class="breaking-label">BREAKING</span>
+    <div class="ticker-wrap">
+      <div class="ticker-move">
+        <span>OpenAI announces GPT-5 with revolutionary multimodal capabilities</span>
+        <span>Meta unveils new AI chip that outperforms Nvidia H100 by 40%</span>
+        <span>EU AI Act enforcement begins — major tech companies face compliance deadlines</span>
+        <span>Google DeepMind achieves new milestone in protein folding research</span>
+        <span>Anthropic raises $4 billion Series E at $60 billion valuation</span>
+        <span>China's Baidu launches ErnieBot 4.0 to compete globally with ChatGPT</span>
+        <span>Tesla Full Self-Driving reaches Level 4 autonomy in urban environments</span>
+        <span>OpenAI announces GPT-5 with revolutionary multimodal capabilities</span>
+        <span>Meta unveils new AI chip that outperforms Nvidia H100 by 40%</span>
+        <span>EU AI Act enforcement begins — major tech companies face compliance deadlines</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-main">
+        <a href="article.html">
+          <div class="hero-img hero-img-1">
+            <span class="hero-category-badge">AI News</span>
+          </div>
+          <div class="hero-content">
+            <h1>OpenAI Unveils GPT-5: The Most Powerful AI Model Ever Created Sets New Benchmarks Across Every Domain</h1>
+            <p>The latest generation language model demonstrates unprecedented reasoning abilities, surpassing human-level performance on medical, legal, and scientific tasks while introducing real-time video understanding capabilities.</p>
+            <div class="meta">
+              <span class="author">By James Mitchell</span>
+              <span class="date">June 14, 2026</span>
+              <span class="read-time">5 min read</span>
+            </div>
+            <a href="article.html" class="btn-read-more">Read More →</a>
+          </div>
+        </a>
+      </div>
+      <div class="hero-side">
+        <div class="hero-side-card">
+          <div class="side-img side-img-1"></div>
+          <div class="side-content">
+            <span class="cat-badge tech">Technology</span>
+            <h3><a href="article.html">Nvidia's Blackwell B300 GPU Shatters Performance Records for AI Training</a></h3>
+            <div class="meta"><span>June 13, 2026</span></div>
+          </div>
+        </div>
+        <div class="hero-side-card">
+          <div class="side-img side-img-2"></div>
+          <div class="side-content">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">Microsoft Integrates Copilot Into Every Windows Product by Q4 2026</a></h3>
+            <div class="meta"><span>June 13, 2026</span></div>
+          </div>
+        </div>
+        <div class="hero-side-card">
+          <div class="side-img side-img-3"></div>
+          <div class="side-content">
+            <span class="cat-badge science">Science</span>
+            <h3><a href="article.html">DeepMind's AlphaFold 3 Solves 98% of All Known Protein Structures</a></h3>
+            <div class="meta"><span>June 12, 2026</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AD BANNER -->
+<div class="ad-banner container">
+  <div class="ad-leaderboard">
+    <span class="ad-label">Advertisement</span>
+    <p>728 × 90 — Leaderboard Ad Space</p>
+    <small>Contact us to advertise here: ads@futureainews.org</small>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-wrapper container">
+  <main class="main-content">
+
+    <!-- LATEST NEWS -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Latest News</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="article-grid" id="latestGrid">
+        <article class="article-card">
+          <div class="card-img card-img-ai"></div>
+          <div class="card-body">
+            <span class="cat-badge ai">AI News</span>
+            <h3><a href="article.html">Claude 4 Opus Sets New Standard in Complex Reasoning and Code Generation</a></h3>
+            <p>Anthropic's newest model outperforms all competitors on MMLU, HumanEval, and real-world agent benchmarks...</p>
+            <div class="meta"><span>Sarah Chen</span><span>June 14, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="card-img card-img-tech"></div>
+          <div class="card-body">
+            <span class="cat-badge tech">Technology</span>
+            <h3><a href="article.html">Apple's M5 Ultra Chip Brings On-Device AI to Mac Studio at Unprecedented Speed</a></h3>
+            <p>The new silicon architecture delivers 40 TOPS neural engine performance, enabling local LLM inference...</p>
+            <div class="meta"><span>David Park</span><span>June 13, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="card-img card-img-biz"></div>
+          <div class="card-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">AI Startup Funding Hits $120 Billion in First Half of 2026, Shattering Records</a></h3>
+            <p>Venture capital continues to pour into artificial intelligence as enterprise adoption accelerates globally...</p>
+            <div class="meta"><span>Emma Wilson</span><span>June 13, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="card-img card-img-sci"></div>
+          <div class="card-body">
+            <span class="cat-badge science">Science</span>
+            <h3><a href="article.html">AI-Powered Drug Discovery Platform Identifies 3 New Cancer Treatments in 30 Days</a></h3>
+            <p>A collaboration between BioAI Labs and Johns Hopkins University yields breakthrough results...</p>
+            <div class="meta"><span>Dr. Lisa Ray</span><span>June 12, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="card-img card-img-start"></div>
+          <div class="card-body">
+            <span class="cat-badge startup">Startups</span>
+            <h3><a href="article.html">Perplexity AI Secures $500M Series D, Valued at $9 Billion After Rapid Growth</a></h3>
+            <p>The AI search engine startup reports 10x user growth year-over-year, challenging Google's dominance...</p>
+            <div class="meta"><span>Tom Blake</span><span>June 12, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card">
+          <div class="card-img card-img-opinion"></div>
+          <div class="card-body">
+            <span class="cat-badge opinion">Opinion</span>
+            <h3><a href="article.html">Why AGI May Arrive Sooner Than Most Experts Predict — And What We Must Do Now</a></h3>
+            <p>The pace of AI capability improvements continues to outstrip even the most optimistic forecasts...</p>
+            <div class="meta"><span>Prof. Alan Torres</span><span>June 11, 2026</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="load-more-wrap">
+        <button class="btn-load-more" id="loadMoreBtn">Load More Articles</button>
+      </div>
+    </section>
+
+    <!-- TOP STORIES -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Top Stories</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="top-stories">
+        <article class="story-row">
+          <div class="story-img story-img-1"></div>
+          <div class="story-body">
+            <span class="cat-badge ai">AI News</span>
+            <h3><a href="article.html">The Race to Build Artificial General Intelligence: Where OpenAI, Anthropic, and DeepMind Stand Today</a></h3>
+            <p>As the biggest AI labs race toward AGI, experts debate what "general intelligence" truly means and which organization is closest to achieving it. We take a deep look at the current state of the field.</p>
+            <div class="meta"><span>By Rebecca Stone</span><span>June 14, 2026</span><span>8 min read</span></div>
+            <a href="article.html" class="link-read">Read Full Story →</a>
+          </div>
+        </article>
+        <article class="story-row">
+          <div class="story-img story-img-2"></div>
+          <div class="story-body">
+            <span class="cat-badge tech">Technology</span>
+            <h3><a href="article.html">Autonomous Vehicles 2026: How Self-Driving Cars Finally Became a Reality on Public Roads</a></h3>
+            <p>After years of promises and setbacks, fully autonomous robotaxis from Waymo and Tesla are now operating in 47 US cities. Here's how the technology finally matured enough for mass deployment.</p>
+            <div class="meta"><span>By Carlos Rivera</span><span>June 13, 2026</span><span>10 min read</span></div>
+            <a href="article.html" class="link-read">Read Full Story →</a>
+          </div>
+        </article>
+        <article class="story-row">
+          <div class="story-img story-img-3"></div>
+          <div class="story-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">How AI is Replacing White-Collar Jobs — And Creating Entirely New Career Categories</a></h3>
+            <p>A new McKinsey report finds that 30% of knowledge work tasks are now automated by AI tools, but the labor market is adapting faster than expected with new roles emerging in AI oversight and curation.</p>
+            <div class="meta"><span>By Nina Ford</span><span>June 12, 2026</span><span>7 min read</span></div>
+            <a href="article.html" class="link-read">Read Full Story →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MID AD -->
+    <div class="ad-banner">
+      <div class="ad-leaderboard">
+        <span class="ad-label">Advertisement</span>
+        <p>728 × 90 — Mid Content Ad Space</p>
+        <small>Contact us: ads@futureainews.org</small>
+      </div>
+    </div>
+
+    <!-- AI TECHNOLOGY SECTION -->
+    <section class="section">
+      <div class="section-header">
+        <h2><span class="accent-bar"></span> AI Technology</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="article-grid-2">
+        <article class="article-card-h">
+          <div class="card-img-h card-img-ai"></div>
+          <div class="card-body">
+            <span class="cat-badge ai">AI</span>
+            <h3><a href="article.html">Multimodal AI Models Can Now See, Hear, and Understand Video in Real Time</a></h3>
+            <div class="meta"><span>June 11, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-tech"></div>
+          <div class="card-body">
+            <span class="cat-badge tech">Tech</span>
+            <h3><a href="article.html">Quantum Computing Meets AI: IBM's 10,000-Qubit Processor Changes the Game</a></h3>
+            <div class="meta"><span>June 10, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-sci"></div>
+          <div class="card-body">
+            <span class="cat-badge science">Science</span>
+            <h3><a href="article.html">Brain-Computer Interfaces Get AI Upgrade: Neuralink Reports 99% Accuracy</a></h3>
+            <div class="meta"><span>June 10, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-start"></div>
+          <div class="card-body">
+            <span class="cat-badge startup">Startup</span>
+            <h3><a href="article.html">Mistral AI Releases Open-Source Model That Rivals GPT-4 Performance</a></h3>
+            <div class="meta"><span>June 9, 2026</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BUSINESS SECTION -->
+    <section class="section">
+      <div class="section-header">
+        <h2><span class="accent-bar biz-bar"></span> Business & Finance</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="article-grid-2">
+        <article class="article-card-h">
+          <div class="card-img-h card-img-biz"></div>
+          <div class="card-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">Nvidia Becomes First $5 Trillion Company as AI Chip Demand Soars</a></h3>
+            <div class="meta"><span>June 11, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-opinion"></div>
+          <div class="card-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">Amazon AWS Launches 200 New AI Services as Cloud Competition Heats Up</a></h3>
+            <div class="meta"><span>June 10, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-tech"></div>
+          <div class="card-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">Goldman Sachs: AI Will Add $15.7 Trillion to Global Economy by 2030</a></h3>
+            <div class="meta"><span>June 9, 2026</span></div>
+          </div>
+        </article>
+        <article class="article-card-h">
+          <div class="card-img-h card-img-ai"></div>
+          <div class="card-body">
+            <span class="cat-badge business">Business</span>
+            <h3><a href="article.html">AI-Powered Trading Systems Now Account for 78% of All Stock Market Volume</a></h3>
+            <div class="meta"><span>June 8, 2026</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+    <section class="section">
+      <div class="section-header">
+        <h2>Video News</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="video-grid">
+        <div class="video-card">
+          <div class="video-thumb video-thumb-1">
+            <div class="play-btn">▶</div>
+          </div>
+          <h4><a href="#">WATCH: GPT-5 Live Demo — We Tested It So You Don't Have To</a></h4>
+          <span class="meta">12:34 · June 14, 2026</span>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb video-thumb-2">
+            <div class="play-btn">▶</div>
+          </div>
+          <h4><a href="#">WATCH: Inside Anthropic's Secret Research Lab</a></h4>
+          <span class="meta">18:22 · June 13, 2026</span>
+        </div>
+        <div class="video-card">
+          <div class="video-thumb video-thumb-3">
+            <div class="play-btn">▶</div>
+          </div>
+          <h4><a href="#">WATCH: AI vs Human — Who Wins the 2026 Coding Challenge?</a></h4>
+          <span class="meta">25:07 · June 12, 2026</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-inner">
+        <div class="newsletter-icon">📧</div>
+        <h2>Stay Ahead of AI</h2>
+        <p>Get the latest AI news, analysis, and exclusive interviews delivered to your inbox every morning.</p>
+        <form class="newsletter-form" onsubmit="return false;">
+          <input type="email" placeholder="Enter your email address" />
+          <button type="submit">Subscribe Free</button>
+        </form>
+        <small>Join 250,000+ subscribers. No spam. Unsubscribe anytime.</small>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <!-- TRENDING -->
+    <div class="widget">
+      <div class="widget-header">Trending Now</div>
+      <ol class="trending-list">
+        <li><a href="article.html">GPT-5 Achieves Perfect Score on Bar Exam and Medical Licensing Test</a></li>
+        <li><a href="article.html">Meta's LLaMA 4 Released as Open Source — Developers React</a></li>
+        <li><a href="article.html">EU Fines Google €4.2B for AI Market Abuse Under New Act</a></li>
+        <li><a href="article.html">Humanoid Robots Enter US Warehouses — 50,000 Units Deployed</a></li>
+        <li><a href="article.html">AI Writes Its First Peer-Reviewed Scientific Paper Accepted in Nature</a></li>
+        <li><a href="article.html">Apple's AI Features Boost iPhone Sales to Record 250M Units</a></li>
+        <li><a href="article.html">X.AI's Grok 3 Challenges Claude and ChatGPT with New Benchmark</a></li>
+        <li><a href="article.html">China Deploys World's Largest AI Supercomputer Cluster</a></li>
+      </ol>
+    </div>
+
+    <!-- AD 300x250 -->
+    <div class="ad-sidebar">
+      <div class="ad-medium-rect">
+        <span class="ad-label">Advertisement</span>
+        <p>300 × 250</p>
+        <small>ads@futureainews.org</small>
+      </div>
+    </div>
+
+    <!-- MOST POPULAR -->
+    <div class="widget">
+      <div class="widget-header">Most Popular</div>
+      <div class="popular-list">
+        <div class="popular-item">
+          <div class="pop-img pop-img-1"></div>
+          <div class="pop-body">
+            <h5><a href="article.html">How I Used AI to Build a $1M Business in 6 Months</a></h5>
+            <span class="meta">June 10, 2026</span>
+          </div>
+        </div>
+        <div class="popular-item">
+          <div class="pop-img pop-img-2"></div>
+          <div class="pop-body">
+            <h5><a href="article.html">The 10 Best AI Tools Every Professional Needs in 2026</a></h5>
+            <span class="meta">June 9, 2026</span>
+          </div>
+        </div>
+        <div class="popular-item">
+          <div class="pop-img pop-img-3"></div>
+          <div class="pop-body">
+            <h5><a href="article.html">Will AI Replace Your Job? The Definitive 2026 Guide</a></h5>
+            <span class="meta">June 8, 2026</span>
+          </div>
+        </div>
+        <div class="popular-item">
+          <div class="pop-img pop-img-4"></div>
+          <div class="pop-body">
+            <h5><a href="article.html">DeepMind's New Model Can Predict Weather 10 Days in Advance</a></h5>
+            <span class="meta">June 7, 2026</span>
+          </div>
+        </div>
+        <div class="popular-item">
+          <div class="pop-img pop-img-5"></div>
+          <div class="pop-body">
+            <h5><a href="article.html">OpenAI's Revenue Hits $10 Billion — Here's the Business Model</a></h5>
+            <span class="meta">June 6, 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- AD 300x600 -->
+    <div class="ad-sidebar">
+      <div class="ad-half-page">
+        <span class="ad-label">Advertisement</span>
+        <p>300 × 600</p>
+        <small>Premium Ad Space<br>ads@futureainews.org</small>
+      </div>
+    </div>
+
+    <!-- FOLLOW US -->
+    <div class="widget">
+      <div class="widget-header">Follow Us</div>
+      <div class="follow-grid">
+        <a href="#" class="follow-btn tw">𝕏 Twitter<br><small>45K followers</small></a>
+        <a href="#" class="follow-btn fb">f Facebook<br><small>82K likes</small></a>
+        <a href="#" class="follow-btn yt">▶ YouTube<br><small>120K subs</small></a>
+        <a href="#" class="follow-btn li">in LinkedIn<br><small>38K followers</small></a>
+      </div>
+    </div>
+
+    <!-- MINI NEWSLETTER -->
+    <div class="widget widget-newsletter">
+      <div class="widget-header">Daily Newsletter</div>
+      <p>Top AI stories every morning.</p>
+      <form onsubmit="return false;">
+        <input type="email" placeholder="Your email" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+  </aside>
+</div>
+
+<!-- SPONSORS SECTION -->
+<section class="sponsors-section">
+  <div class="container">
+    <h3>Our Sponsors & Partners</h3>
+    <div class="sponsors-grid">
+      <div class="sponsor-logo">NVIDIA</div>
+      <div class="sponsor-logo">Microsoft</div>
+      <div class="sponsor-logo">Google</div>
+      <div class="sponsor-logo">AWS</div>
+      <div class="sponsor-logo">IBM</div>
+      <div class="sponsor-logo">Intel</div>
+    </div>
+    <p class="sponsor-cta">Interested in sponsoring FutureAI? <a href="mailto:sponsors@futureainews.org">Get in touch →</a></p>
+  </div>
+</section>
+
+<!-- OPINION & SCIENCE ROW -->
+<div class="container">
+  <div class="two-col-sections">
+    <section class="section">
+      <div class="section-header">
+        <h2><span class="accent-bar opinion-bar"></span> Opinion & Analysis</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="opinion-list">
+        <article class="opinion-card">
+          <span class="cat-badge opinion">Opinion</span>
+          <h4><a href="article.html">We Are Building Gods — And We Need to Be Careful About It</a></h4>
+          <p>The trajectory of AI development raises profound questions about control, safety, and what it means to create minds more powerful than our own.</p>
+          <div class="meta"><span>Prof. Maria Santos</span><span>June 14, 2026</span></div>
+        </article>
+        <article class="opinion-card">
+          <span class="cat-badge opinion">Opinion</span>
+          <h4><a href="article.html">AI Regulation Is Stifling Innovation — Here's a Better Approach</a></h4>
+          <p>Heavy-handed regulation risks pushing AI development to less safety-conscious jurisdictions.</p>
+          <div class="meta"><span>John Davies</span><span>June 12, 2026</span></div>
+        </article>
+        <article class="opinion-card">
+          <span class="cat-badge opinion">Opinion</span>
+          <h4><a href="article.html">The Education System Must Adapt to AI or Become Irrelevant</a></h4>
+          <p>Universities are at a crossroads: embrace AI as a teaching tool or risk producing graduates unprepared for the modern world.</p>
+          <div class="meta"><span>Dr. Angela Kim</span><span>June 10, 2026</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2><span class="accent-bar sci-bar"></span> Science & Research</h2>
+        <a href="category.html" class="see-all">See All →</a>
+      </div>
+      <div class="opinion-list">
+        <article class="opinion-card">
+          <span class="cat-badge science">Science</span>
+          <h4><a href="article.html">AI Diagnoses Alzheimer's Disease 15 Years Before Symptoms Appear</a></h4>
+          <p>A new deep learning model trained on 500,000 brain scans can predict neurodegeneration with 94% accuracy decades in advance.</p>
+          <div class="meta"><span>Nature Journal</span><span>June 14, 2026</span></div>
+        </article>
+        <article class="opinion-card">
+          <span class="cat-badge science">Science</span>
+          <h4><a href="article.html">Machine Learning Discovers New Class of Antibiotics in 48 Hours</a></h4>
+          <p>MIT researchers used AI to screen 100 million compounds, identifying three novel antibiotic candidates effective against resistant bacteria.</p>
+          <div class="meta"><span>MIT Research</span><span>June 11, 2026</span></div>
+        </article>
+        <article class="opinion-card">
+          <span class="cat-badge science">Science</span>
+          <h4><a href="article.html">AI Models Climate Change With 1,000x More Accuracy Than Previous Systems</a></h4>
+          <p>The new Earth-2 simulation platform by NVIDIA and NOAA runs century-scale climate models in hours.</p>
+          <div class="meta"><span>Science Daily</span><span>June 9, 2026</span></div>
+        </article>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">Future<span>AI</span></div>
+        <p>FutureAI is your premier destination for artificial intelligence, technology, and innovation news. Trusted by 2 million readers worldwide.</p>
+        <div class="social-icons footer-social">
+          <a href="#">𝕏</a><a href="#">f</a><a href="#">▶</a><a href="#">📷</a><a href="#">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="category.html">AI News</a></li>
+          <li><a href="category.html">Technology</a></li>
+          <li><a href="category.html">Business</a></li>
+          <li><a href="category.html">Science</a></li>
+          <li><a href="category.html">Startups</a></li>
+          <li><a href="category.html">Opinion</a></li>
+          <li><a href="category.html">Videos</a></li>
+          <li><a href="category.html">Podcasts</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press Kit</a></li>
+          <li><a href="#">Advertise</a></li>
+          <li><a href="#">Sponsor Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li>📧 news@futureainews.org</li>
+          <li>📢 ads@futureainews.org</li>
+          <li>🤝 sponsors@futureainews.org</li>
+          <li>📍 San Francisco, CA</li>
+        </ul>
+        <h4 style="margin-top:1.2rem;">Newsletter</h4>
+        <form class="footer-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email" />
+          <button>Go</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 FutureAI. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Advertise With Us</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI News — FutureAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-date">Sunday, June 14, 2026</span>
+    <div class="topbar-right">
+      <div class="social-icons"><a href="#">𝕏</a><a href="#">f</a><a href="#">▶</a><a href="#">📷</a><a href="#">in</a></div>
+      <a href="#" class="btn-subscribe">Subscribe</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <div class="logo">
+      <a href="index.html">
+        <span class="logo-future">Future</span><span class="logo-ai">AI</span>
+        <small>Your Source for AI & Technology News</small>
+      </a>
+    </div>
+    <div class="header-right">
+      <button class="search-toggle" id="searchToggle">🔍</button>
+      <button class="hamburger" id="hamburger">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="main-nav">
+  <div class="container nav-inner">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="category.html" class="active">AI News</a></li>
+      <li><a href="category.html">Technology</a></li>
+      <li><a href="category.html">Business</a></li>
+      <li><a href="category.html">Science</a></li>
+      <li><a href="category.html">Startups</a></li>
+      <li><a href="category.html">Opinion</a></li>
+      <li><a href="category.html">Videos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="breaking-ticker">
+  <div class="container ticker-inner">
+    <span class="breaking-label">BREAKING</span>
+    <div class="ticker-wrap">
+      <div class="ticker-move">
+        <span>OpenAI announces GPT-5 with revolutionary multimodal capabilities</span>
+        <span>Meta unveils new AI chip that outperforms Nvidia H100 by 40%</span>
+        <span>EU AI Act enforcement begins — major tech companies face compliance deadlines</span>
+        <span>OpenAI announces GPT-5 with revolutionary multimodal capabilities</span>
+        <span>Meta unveils new AI chip that outperforms Nvidia H100 by 40%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CATEGORY HEADER -->
+<div class="category-header">
+  <div class="container">
+    <div class="cat-header-inner">
+      <div>
+        <span class="cat-badge ai" style="font-size:12px;padding:5px 14px;margin-bottom:8px;display:inline-block;">AI News</span>
+        <h1>Artificial Intelligence News</h1>
+        <p>The latest news, research, and analysis from the world of artificial intelligence — from large language models to robotics, computer vision, and beyond.</p>
+      </div>
+      <div class="cat-stats">
+        <div class="stat"><strong>1,240</strong><span>Articles</span></div>
+        <div class="stat"><strong>2.1M</strong><span>Monthly Readers</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN + SIDEBAR -->
+<div class="main-wrapper container" style="padding-top:24px;padding-bottom:24px;">
+  <main class="main-content">
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+      <span>Sort by:</span>
+      <button class="filter-btn active">Latest</button>
+      <button class="filter-btn">Most Popular</button>
+      <button class="filter-btn">Most Discussed</button>
+      <button class="filter-btn">This Week</button>
+    </div>
+
+    <div class="article-grid" style="margin-top:20px;">
+      <article class="article-card">
+        <div class="card-img card-img-ai"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">OpenAI Unveils GPT-5: The Most Powerful AI Model Ever Created</a></h3>
+          <p>The latest model achieves unprecedented performance across reasoning, coding, and multimodal tasks...</p>
+          <div class="meta"><span>James Mitchell</span><span>June 14, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-tech"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">Claude 4 Opus Sets New Standard in Complex Reasoning</a></h3>
+          <p>Anthropic's newest model outperforms all competitors on MMLU, HumanEval, and agent benchmarks...</p>
+          <div class="meta"><span>Sarah Chen</span><span>June 14, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-sci"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">Gemini Ultra 2.0 Scores 95% on PhD-Level Reasoning Benchmark</a></h3>
+          <p>Google DeepMind's flagship model surpasses human expert performance on GPQA...</p>
+          <div class="meta"><span>Anna Lee</span><span>June 13, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-biz"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">Multimodal AI Models Now Understand Video in Real Time</a></h3>
+          <p>New capabilities allow AI systems to watch live video and provide instant analysis...</p>
+          <div class="meta"><span>Tom Blake</span><span>June 12, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-start"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">The Race to AGI: Where OpenAI, Anthropic, and DeepMind Stand</a></h3>
+          <p>An in-depth look at the current state of artificial general intelligence research...</p>
+          <div class="meta"><span>Rebecca Stone</span><span>June 11, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-opinion"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">X.AI's Grok 3 Challenges Claude and ChatGPT with New Benchmarks</a></h3>
+          <p>Elon Musk's AI company releases its most capable model yet, claiming top spots...</p>
+          <div class="meta"><span>Kevin Park</span><span>June 10, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-ai"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">Mistral AI Releases Open-Source Model Rivaling GPT-4</a></h3>
+          <p>The French AI startup continues to push the boundaries of open-source language models...</p>
+          <div class="meta"><span>Emma Wilson</span><span>June 9, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-tech"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">AI Agents Can Now Autonomously Browse the Web and Complete Tasks</a></h3>
+          <p>New agentic AI systems can independently plan, research, and execute multi-step tasks...</p>
+          <div class="meta"><span>David Park</span><span>June 8, 2026</span></div>
+        </div>
+      </article>
+      <article class="article-card">
+        <div class="card-img card-img-sci"></div>
+        <div class="card-body">
+          <span class="cat-badge ai">AI News</span>
+          <h3><a href="article.html">Meta's LLaMA 4: Open Source AI Reaches New Heights</a></h3>
+          <p>The release of LLaMA 4 continues Meta's commitment to open AI development...</p>
+          <div class="meta"><span>Carlos Rivera</span><span>June 7, 2026</span></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <a href="#" class="page-btn active">1</a>
+      <a href="#" class="page-btn">2</a>
+      <a href="#" class="page-btn">3</a>
+      <a href="#" class="page-btn">4</a>
+      <a href="#" class="page-btn">5</a>
+      <span>...</span>
+      <a href="#" class="page-btn">24</a>
+      <a href="#" class="page-btn next">Next →</a>
+    </div>
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="widget">
+      <div class="widget-header">Trending Now</div>
+      <ol class="trending-list">
+        <li><a href="article.html">GPT-5 Achieves Perfect Score on Bar Exam</a></li>
+        <li><a href="article.html">Meta's LLaMA 4 Released as Open Source</a></li>
+        <li><a href="article.html">EU Fines Google €4.2B Under AI Act</a></li>
+        <li><a href="article.html">Humanoid Robots Enter US Warehouses</a></li>
+        <li><a href="article.html">AI Writes Nature-Accepted Paper</a></li>
+        <li><a href="article.html">Apple AI Features Boost iPhone Sales</a></li>
+        <li><a href="article.html">Grok 3 Challenges Claude and ChatGPT</a></li>
+        <li><a href="article.html">China's World-Largest AI Supercomputer</a></li>
+      </ol>
+    </div>
+    <div class="ad-sidebar">
+      <div class="ad-medium-rect">
+        <span class="ad-label">Advertisement</span>
+        <p>300 × 250</p>
+        <small>ads@futureainews.org</small>
+      </div>
+    </div>
+    <div class="widget widget-newsletter">
+      <div class="widget-header">Daily Newsletter</div>
+      <p>Top AI stories every morning.</p>
+      <form onsubmit="return false;">
+        <input type="email" placeholder="Your email" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="ad-sidebar">
+      <div class="ad-half-page">
+        <span class="ad-label">Advertisement</span>
+        <p>300 × 600</p>
+        <small>Premium Ad Space<br>ads@futureainews.org</small>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">Future<span>AI</span></div>
+        <p>Your premier destination for AI and technology news.</p>
+        <div class="social-icons footer-social">
+          <a href="#">𝕏</a><a href="#">f</a><a href="#">▶</a><a href="#">📷</a><a href="#">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="category.html">AI News</a></li>
+          <li><a href="category.html">Technology</a></li>
+          <li><a href="category.html">Business</a></li>
+          <li><a href="category.html">Science</a></li>
+          <li><a href="category.html">Startups</a></li>
+          <li><a href="category.html">Opinion</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Advertise</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p>Top AI stories every morning.</p>
+        <form class="footer-form" onsubmit="return false;">
+          <input type="email" placeholder="Your email" />
+          <button>Go</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 FutureAI. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Advertise With Us</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+.category-header { background: linear-gradient(135deg, #0d1117, #1a3a5c); color: #fff; padding: 32px 0; }
+.cat-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.category-header h1 { font-family: 'Merriweather', serif; font-size: 28px; font-weight: 900; margin-bottom: 8px; }
+.category-header p { color: #aaa; font-size: 14px; max-width: 600px; line-height: 1.6; }
+.cat-stats { display: flex; gap: 32px; }
+.stat { text-align: center; }
+.stat strong { display: block; font-size: 28px; font-weight: 900; color: #e63946; }
+.stat span { font-size: 12px; color: #888; }
+.filter-bar { display: flex; align-items: center; gap: 8px; background: #fff; padding: 12px 16px; border-radius: 6px; font-size: 13px; color: #666; flex-wrap: wrap; }
+.filter-btn { background: none; border: 1px solid #ddd; padding: 5px 14px; border-radius: 20px; cursor: pointer; font-size: 13px; transition: all .2s; }
+.filter-btn.active, .filter-btn:hover { background: #e63946; color: #fff; border-color: #e63946; }
+.pagination { display: flex; align-items: center; gap: 6px; margin-top: 24px; justify-content: center; }
+.page-btn { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border: 1px solid #ddd; border-radius: 4px; font-size: 13px; color: #555; transition: all .2s; }
+.page-btn.active, .page-btn:hover { background: #e63946; color: #fff; border-color: #e63946; }
+.page-btn.next { width: auto; padding: 0 14px; }
+</style>
+
+<script src="js/main.js"></script>
+</body>
+</html>

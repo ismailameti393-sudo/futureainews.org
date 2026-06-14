@@ -1,0 +1,49 @@
+/* Article Page Styles */
+.article-container { max-width: 780px; }
+.breadcrumb { font-size: 12px; color: #999; margin-bottom: 16px; }
+.breadcrumb a { color: #e63946; }
+.breadcrumb a:hover { text-decoration: underline; }
+
+.article-header { margin-bottom: 20px; }
+.article-title { font-family: 'Merriweather', serif; font-size: 32px; font-weight: 900; line-height: 1.3; color: #0d1117; margin: 12px 0 16px; }
+.article-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; border-bottom: 1px solid #eee; padding-bottom: 14px; }
+.author-info { display: flex; align-items: center; gap: 10px; }
+.author-avatar { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, #1e3c72, #2a5298); }
+.author-name { display: block; font-weight: 600; font-size: 14px; color: #0d1117; }
+.author-role { display: block; font-size: 12px; color: #999; }
+.article-details { display: flex; gap: 8px; font-size: 13px; color: #999; align-items: center; }
+
+.share-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: #666; }
+.share-btn { padding: 5px 12px; border-radius: 4px; font-size: 12px; font-weight: 600; color: #fff; }
+.share-btn.tw { background: #000; }
+.share-btn.fb { background: #1877f2; }
+.share-btn.li { background: #0a66c2; }
+.share-btn.copy { background: #555; }
+
+.article-body { font-size: 16px; line-height: 1.8; color: #333; }
+.article-lead { font-size: 18px; font-weight: 500; line-height: 1.7; color: #222; margin-bottom: 20px; border-left: 4px solid #e63946; padding-left: 16px; }
+.article-body p { margin-bottom: 18px; }
+.article-body h2 { font-family: 'Merriweather', serif; font-size: 22px; font-weight: 700; color: #0d1117; margin: 28px 0 12px; }
+.article-quote { border-left: 4px solid #e63946; padding: 16px 20px; background: #fafafa; font-size: 17px; font-style: italic; color: #444; margin: 24px 0; border-radius: 0 6px 6px 0; }
+
+.article-tags { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.article-tags a { background: #f0f0f0; color: #555; padding: 4px 12px; border-radius: 20px; font-size: 12px; transition: background .2s; }
+.article-tags a:hover { background: #e63946; color: #fff; }
+
+.author-box { display: flex; gap: 16px; background: #f8f8f8; border: 1px solid #eee; border-radius: 8px; padding: 20px; margin-top: 28px; }
+.author-avatar-lg { width: 80px; min-width: 80px; height: 80px; border-radius: 50%; background: linear-gradient(135deg, #1e3c72, #2a5298); }
+.author-box h4 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.author-box p { font-size: 13px; color: #666; line-height: 1.6; margin-bottom: 8px; }
+
+.comments-section { margin-top: 32px; }
+.comments-section h3 { font-family: 'Merriweather', serif; font-size: 20px; font-weight: 700; margin-bottom: 20px; border-bottom: 2px solid #e63946; padding-bottom: 8px; }
+.comment-form { background: #f8f8f8; padding: 16px; border-radius: 6px; margin-bottom: 24px; }
+.comment-form input, .comment-form textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; margin-bottom: 10px; font-family: inherit; }
+.comment-form textarea { height: 100px; resize: vertical; }
+.comment-form button { background: #e63946; color: #fff; border: none; padding: 10px 24px; border-radius: 4px; font-weight: 600; cursor: pointer; }
+.comment { display: flex; gap: 12px; margin-bottom: 20px; }
+.comment-avatar { width: 40px; min-width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #4a00e0, #8e2de2); }
+.comment-avatar.ca-2 { background: linear-gradient(135deg, #f953c6, #b91d73); }
+.comment-body strong { font-size: 14px; color: #0d1117; margin-right: 8px; }
+.comment-date { font-size: 12px; color: #999; }
+.comment-body p { font-size: 14px; color: #555; line-height: 1.6; margin-top: 4px; }
